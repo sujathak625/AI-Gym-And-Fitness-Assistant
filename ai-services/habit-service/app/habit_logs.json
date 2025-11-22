@@ -1,0 +1,181 @@
+{
+    "logs": [
+        {
+            "habit": "Running",
+            "status": "Partial",
+            "date": "2025-11-21T11:34:14"
+        },
+        {
+            "habit": "Yoga",
+            "status": "Completed",
+            "date": "2025-11-21T11:34:26"
+        },
+        {
+            "habit": "Yoga",
+            "status": "Completed",
+            "date": "2025-11-21T13:18:59"
+        },
+        {
+            "habit": "Running",
+            "status": "Partial",
+            "date": "2025-11-21T13:19:14"
+        }
+    ],
+    "default": [
+        {
+            "habit": "Yoga",
+            "status": "Completed",
+            "date": "2025-11-22T21:34:31.175470"
+        },
+        {
+            "habit": "Steps",
+            "status": "Skipped",
+            "date": "2025-11-22T21:34:41.020618"
+        },
+        {
+            "habit": "Steps",
+            "status": "Skipped",
+            "date": "2025-11-22T21:34:42.931617"
+        },
+        {
+            "habit": "Walking",
+            "status": "Partial",
+            "date": "2025-11-22T21:34:50.119131"
+        },
+        {
+            "habit": "Walking",
+            "status": "Completed",
+            "date": "2025-11-22T21:34:58.023795"
+        },
+        {
+            "habit": "Walking",
+            "status": "Completed",
+            "date": "2025-11-22T21:34:58.433635"
+        },
+        {
+            "habit": "Walking",
+            "status": "Completed",
+            "date": "2025-11-22T21:34:58.787371"
+        },
+        {
+            "habit": "Walking",
+            "status": "Completed",
+            "date": "2025-11-22T21:34:59.083795"
+        },
+        {
+            "habit": "Walking",
+            "status": "Completed",
+            "date": "2025-11-22T21:34:59.350615"
+        },
+        {
+            "habit": "Walking",
+            "status": "Completed",
+            "date": "2025-11-22T21:34:59.664416"
+        },
+        {
+            "habit": "Steps",
+            "status": "Completed",
+            "date": "2025-11-22T21:35:05.840598"
+        },
+        {
+            "habit": "Steps",
+            "status": "Skipped",
+            "date": "2025-11-22T21:35:10.097995"
+        },
+        {
+            "habit": "Steps",
+            "status": "Skipped",
+            "date": "2025-11-22T21:35:10.279811"
+        },
+        {
+            "habit": "Steps",
+            "status": "Skipped",
+            "date": "2025-11-22T21:35:10.467413"
+        },
+        {
+            "habit": "Steps",
+            "status": "Skipped",
+            "date": "2025-11-22T21:35:10.667484"
+        },
+        {
+            "habit": "Steps",
+            "status": "Skipped",
+            "date": "2025-11-22T21:35:10.858806"
+        },
+        {
+            "habit": "Steps",
+            "status": "Skipped",
+            "date": "2025-11-22T21:35:11.029698"
+        },
+        {
+            "habit": "Steps",
+            "status": "Skipped",
+            "date": "2025-11-22T21:35:11.194771"
+        },
+        {
+            "habit": "Steps",
+            "status": "Skipped",
+            "date": "2025-11-22T21:35:11.377038"
+        },
+        {
+            "habit": "Steps",
+            "status": "Skipped",
+            "date": "2025-11-22T21:35:11.533500"
+        },
+        {
+            "habit": "Steps",
+            "status": "Skipped",
+            "date": "2025-11-22T21:35:13.669299"
+        },
+        {
+            "habit": "Steps",
+            "status": "Skipped",
+            "date": "2025-11-22T21:35:14.097598"
+        },
+        {
+            "habit": "Steps",
+            "status": "Skipped",
+            "date": "2025-11-22T21:35:14.277594"
+        },
+        {
+            "habit": "Steps",
+            "status": "Skipped",
+            "date": "2025-11-22T21:35:14.503166"
+        },
+        {
+            "habit": "Steps",
+            "status": "Completed",
+            "date": "2025-11-22T21:35:18.573693"
+        },
+        {
+            "habit": "Steps",
+            "status": "Completed",
+            "date": "2025-11-22T21:35:18.795469"
+        },
+        {
+            "habit": "Steps",
+            "status": "Completed",
+            "date": "2025-11-22T21:35:18.958844"
+        },
+        {
+            "habit": "Steps",
+            "status": "Completed",
+            "date": "2025-11-22T21:35:19.116858"
+        },
+        {
+            "habit": "Steps",
+            "status": "Completed",
+            "date": "2025-11-22T21:35:19.289760"
+        },
+        {
+            "habit": "Steps",
+            "status": "Completed",
+            "date": "2025-11-22T21:35:19.452590"
+        },
+        {
+            "habit": "Steps",
+            "status": "Completed",
+            "date": "2025-11-22T21:35:19.610683"
+        }
+    ]
+}
